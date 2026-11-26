@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**Using EvoTelemetry**
+**Using Tenths**
 - [[Installation]]
 - [[Getting Started]]
 - [[Grab Window]]

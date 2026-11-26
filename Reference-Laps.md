@@ -1,10 +1,10 @@
 # Reference Laps
 
-EvoTelemetry keeps a local **database of reference laps**, so you don't need to look for the file every time.
+Tenths keeps a local **database of reference laps**, so you don't need to look for the file every time.
 
 ## Adding a reference
 
-When you load a session as reference, EvoTelemetry can offer to store its laps in the database.
+When you load a session as reference, Tenths can offer to store its laps in the database.
 
 ## Using a reference
 

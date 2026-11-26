@@ -2,7 +2,7 @@
 
 ## The comparison
 
-After **Compare**, EvoTelemetry aligns the two laps by position on track (not by time), so every point of the graphs compares the same place on the circuit.
+After **Compare**, Tenths aligns the two laps by position on track (not by time), so every point of the graphs compares the same place on the circuit.
 
 - **Gap vs ref**: time difference at the cursor. Positive (red) = you are behind, negative (green) = you are ahead.
 - **Diff curve and background**: on graphs with *Show diff* on, the background is red where you lose time and green where you gain.

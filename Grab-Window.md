@@ -1,8 +1,17 @@
 # Grab Window
 
-The Grab window reads the telemetry from Assetto Corsa EVO while you drive and saves your laps.
+The Grab window reads the telemetry from the game while you drive and saves your laps.
 
 ![Grab window](images/grab.png)
+
+## Game
+
+Choose the game at the top of the window: **Assetto Corsa EVO** or **Project Motor Racing**. The choice is remembered.
+
+- **Assetto Corsa EVO**: read through the game's shared memory, nothing to set up.
+- **Project Motor Racing**: received over UDP. Enable the UDP telemetry in the game options; Tenths listens on port `7576` and the multicast group `224.0.0.150` (both can be changed in `grab.json`, see [[Settings Files]]). Other tools can listen on the same port at the same time. Laps that go through the pits are marked invalid. PMR sends only the position of the car: the four wheels are placed around it from the car's size and direction, so the map shows the usual lines.
+
+Saved files record which game they come from.
 
 ## Status
 
@@ -15,7 +24,7 @@ The window shows whether the game is running and ready, whether it is recording,
 | **Manual** | Laps stay in memory; press **Save** to write them to a file you choose. |
 | **Auto** | Laps are saved automatically in the folder set with **Folder...**. |
 
-When switching mode with unsaved laps, EvoTelemetry asks before discarding them.
+When switching mode or game with unsaved laps, Tenths asks before discarding them.
 
 ## Buttons
 

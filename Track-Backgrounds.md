@@ -1,6 +1,6 @@
 # Track Backgrounds
 
-Behind the map, EvoTelemetry can draw:
+Behind the map, Tenths can draw:
 
 1. **Track outline**: a PNG image of the circuit (built in for the supported tracks).
 2. **Satellite image** *(experimental)*: aerial photo aligned with the game coordinates.
@@ -13,7 +13,7 @@ If turns are defined for the track, their names are shown. Option: **both** (map
 
 ## Satellite images
 
-For a georeferenced track, EvoTelemetry downloads the image once and keeps it in `Backgrounds\<track>.sat.jpg` (with a `.sat.json` file describing it). Currently available: **Road Atlanta**, with public-domain USDA NAIP imagery.
+For a georeferenced track, Tenths downloads the image once and keeps it in `%LOCALAPPDATA%\EvoTelemetry\Backgrounds\<track>.sat.jpg` (with a `.sat.json` file describing it). Currently available: **Road Atlanta**, with public-domain USDA NAIP imagery.
 
 ## `backgrounds.json`
 

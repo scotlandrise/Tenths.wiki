@@ -1,6 +1,15 @@
 # Settings Files
 
-All files live **next to `EvoTelemetry.exe`**. Delete one to go back to the defaults.
+All files live in **`%LOCALAPPDATA%\EvoTelemetry`** (paste it in the Explorer address bar to open it). The folder keeps the old name of the app, so nothing is lost when updating. Delete a file to go back to the defaults.
+
+| File | Content |
+|---|---|
+| `graphs.json` | Layout and preferences of the Analyze window |
+| `grab.json` | Settings of the Grab window |
+| `references.db` | The [[Reference Laps]] database |
+| `Backgrounds\*.sat.jpg` | Downloaded satellite images (see [[Track Backgrounds]]) |
+
+Older versions kept these files next to the `.exe`: at the first start they are copied to the new folder.
 
 ## `graphs.json`
 
@@ -30,8 +39,15 @@ Layout and preferences of the Analyze window, saved on close.
 
 ## `grab.json`
 
-Mode (manual/auto) and folder of the [[Grab Window]].
+Game, mode (manual/auto) and folder of the [[Grab Window]]. For Project Motor Racing it also holds the UDP settings; edit them with Tenths closed, because the file is rewritten on exit.
+
+| Key | Meaning |
+|---|---|
+| `Game` | `acevo` or `pmr` |
+| `PmrPort` | UDP port of the PMR telemetry (default `7576`) |
+| `PmrMulticast` | `true` to join the multicast group (default); `false` if the game sends to `localhost` or to this PC's address |
+| `PmrMulticastGroup` | Multicast group (default `224.0.0.150`) |
 
 ## `backgrounds.json`
 
-Track data (outline, alignment, turns, georeference). Optional: if missing, the built-in copy is used. See [[Track Backgrounds]].
+Track data (outline, alignment, turns, georeference). Optional, and the only file read from next to the `.exe`: if missing, the built-in copy is used. See [[Track Backgrounds]].

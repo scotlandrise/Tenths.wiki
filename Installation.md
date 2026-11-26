@@ -3,22 +3,24 @@
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- Assetto Corsa EVO (for recording laps; analyzing saved laps works without the game)
+- Assetto Corsa EVO or Project Motor Racing (for recording laps; analyzing saved laps works without the game)
 
 Nothing else: the `.exe` contains the .NET runtime and all libraries.
 
 ## Download
 
 1. Open the [Releases](../releases) page.
-2. Download `EvoTelemetry.exe` from the latest release.
-3. Put it in a folder of its own, for example `C:\Tools\EvoTelemetry\`.
+2. Download `Tenths.exe` from the latest release.
+3. Put it wherever you like, for example `C:\Tools\Tenths\`.
 4. Double-click it.
 
-> **Why a folder of its own?** EvoTelemetry writes its settings (`graphs.json`, `grab.json`) and cached images next to the `.exe`. Avoid `Program Files`, where Windows does not allow writing.
+Settings, reference laps and cached images are kept in `%LOCALAPPDATA%\EvoTelemetry`, not next to the `.exe` (see [[Settings Files]]), so any folder works, `Program Files` included.
 
 ## Updating
 
-Replace `EvoTelemetry.exe` with the new one. Your settings files stay where they are and are read by the new version.
+Replace the `.exe` with the new one. Your settings and reference laps are in `%LOCALAPPDATA%\EvoTelemetry` and are read by the new version.
+
+Coming from **EvoTelemetry**? It is the same app with a new name: put `Tenths.exe` in place of `EvoTelemetry.exe` and everything carries over. If your settings were still next to the old `.exe` (versions before 0.3), put `Tenths.exe` in the same folder for the first start, so they are moved over.
 
 ## Windows SmartScreen
 
