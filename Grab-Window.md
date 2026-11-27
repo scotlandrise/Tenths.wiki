@@ -9,7 +9,7 @@ The Grab window reads the telemetry from the game while you drive and saves your
 Choose the game at the top of the window: **Assetto Corsa EVO** or **Project Motor Racing**. The choice is remembered.
 
 - **Assetto Corsa EVO**: read through the game's shared memory, nothing to set up.
-- **Project Motor Racing**: received over UDP. Enable the UDP telemetry in the game options; Tenths listens on port `7576` and the multicast group `224.0.0.150` (both can be changed in `grab.json`, see [[Settings Files]]). Other tools can listen on the same port at the same time. Laps that go through the pits are marked invalid. PMR sends only the position of the car: the four wheels are placed around it from the car's size and direction, so the map shows the usual lines.
+- **Project Motor Racing**: received over UDP. Enable the UDP telemetry in the game options; Tenths listens on port `7576` and the multicast group `224.0.0.150` (both can be changed in `grab.json`, see [[Settings Files]]). Other tools can listen on the same port at the same time. Laps that go through the pits are marked invalid. In **Auto** mode, if no data arrives for 15 seconds (game paused, in a menu or closed) the laps recorded so far are saved and the grab keeps waiting: when the data comes back, the new laps go to a new file. PMR sends only the position of the car: the four wheels are placed around it from the car's size and direction, so the map shows the usual lines.
 
 Saved files record which game they come from.
 
