@@ -7,7 +7,7 @@ All files live in **`%LOCALAPPDATA%\EvoTelemetry`** (paste it in the Explorer ad
 | `graphs.json` | Layout and preferences of the Analyze window |
 | `grab.json` | Settings of the Grab window |
 | `references.db` | The [[Reference Laps]] database |
-| `Backgrounds\*.sat.jpg` | Downloaded satellite images (see [[Track Backgrounds]]) |
+| `Backgrounds\<sim>\*.sat.jpg` | Downloaded satellite images (see [[Track Backgrounds]]) |
 
 Older versions kept these files next to the `.exe`: at the first start they are copied to the new folder.
 
@@ -50,4 +50,4 @@ Game, mode (manual/auto) and folder of the [[Grab Window]]. For Project Motor Ra
 
 ## `backgrounds.json`
 
-Track data (outline, alignment, turns, georeference). Optional, and the only file read from next to the `.exe`: if missing, the built-in copy is used. See [[Track Backgrounds]].
+Track data (outline, alignment, turns, georeference), one section per sim (`evo`, `pmr`). Optional, and the only file read from next to the `.exe`: if missing, the built-in copy is used. See [[Track Backgrounds]].
