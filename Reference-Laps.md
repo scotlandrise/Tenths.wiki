@@ -16,4 +16,4 @@ Each saved lap remembers its game (**EVO** or **PMR**, in the *Game* column): th
 
 From the menu you can open the reference manager to rename or delete stored laps.
 
-The database is a single LiteDB file, `references.db` in `%LOCALAPPDATA%\EvoTelemetry`: copy it to move your references to another PC.
+The database is a single LiteDB file, `references.db` in `%LOCALAPPDATA%\Tenths`: copy it to move your references to another PC.

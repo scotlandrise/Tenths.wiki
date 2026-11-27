@@ -13,7 +13,7 @@ Choose one lap in *Reference* and one in *Mine* first.
 It fills after **Compare**.
 
 **Where are my settings?**
-In `%LOCALAPPDATA%\EvoTelemetry`. See [[Settings Files]].
+In `%LOCALAPPDATA%\Tenths`. See [[Settings Files]].
 
 **The window opens off-screen.**
 It shouldn't: if the saved position is not on any monitor, the window is centered. Otherwise delete the `Window` section in `graphs.json`.

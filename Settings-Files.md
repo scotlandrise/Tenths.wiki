@@ -1,6 +1,6 @@
 # Settings Files
 
-All files live in **`%LOCALAPPDATA%\EvoTelemetry`** (paste it in the Explorer address bar to open it). The folder keeps the old name of the app, so nothing is lost when updating. Delete a file to go back to the defaults.
+All files live in **`%LOCALAPPDATA%\Tenths`** (paste it in the Explorer address bar to open it). Delete a file to go back to the defaults.
 
 | File | Content |
 |---|---|
@@ -9,7 +9,7 @@ All files live in **`%LOCALAPPDATA%\EvoTelemetry`** (paste it in the Explorer ad
 | `references.db` | The [[Reference Laps]] database |
 | `Backgrounds\<sim>\*.sat.jpg` | Downloaded satellite images (see [[Track Backgrounds]]) |
 
-Older versions kept these files next to the `.exe`: at the first start they are copied to the new folder.
+Coming from EvoTelemetry: at the first start of Tenths, the old `%LOCALAPPDATA%\EvoTelemetry` folder is copied here (the old one is left as it is, you can delete it). Versions up to 0.2 kept the files next to the `.exe`: they are copied over too, the first time.
 
 ## `graphs.json`
 

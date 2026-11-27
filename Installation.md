@@ -14,13 +14,13 @@ Nothing else: the `.exe` contains the .NET runtime and all libraries.
 3. Put it wherever you like, for example `C:\Tools\Tenths\`.
 4. Double-click it.
 
-Settings, reference laps and cached images are kept in `%LOCALAPPDATA%\EvoTelemetry`, not next to the `.exe` (see [[Settings Files]]), so any folder works, `Program Files` included.
+Settings, reference laps and cached images are kept in `%LOCALAPPDATA%\Tenths`, not next to the `.exe` (see [[Settings Files]]), so any folder works, `Program Files` included.
 
 ## Updating
 
-Replace the `.exe` with the new one. Your settings and reference laps are in `%LOCALAPPDATA%\EvoTelemetry` and are read by the new version.
+Replace the `.exe` with the new one. Your settings and reference laps are in `%LOCALAPPDATA%\Tenths` and are read by the new version.
 
-Coming from **EvoTelemetry**? It is the same app with a new name: put `Tenths.exe` in place of `EvoTelemetry.exe` and everything carries over. If your settings were still next to the old `.exe` (versions before 0.3), put `Tenths.exe` in the same folder for the first start, so they are moved over.
+Coming from **EvoTelemetry**? It is the same app with a new name: put `Tenths.exe` in place of `EvoTelemetry.exe`. At the first start your settings and reference laps are copied from `%LOCALAPPDATA%\EvoTelemetry` (or from next to the old `.exe`, for older versions: in that case start `Tenths.exe` from the same folder the first time).
 
 ## Windows SmartScreen
 

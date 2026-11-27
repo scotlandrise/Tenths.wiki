@@ -13,7 +13,7 @@ If turns are defined for the track, their names are shown. Option: **both** (map
 
 ## Satellite images
 
-For a georeferenced track, Tenths downloads the image once and keeps it in `%LOCALAPPDATA%\EvoTelemetry\Backgrounds\<sim>\<track>.sat.jpg` (with a `.sat.json` file describing it). Currently available: **Road Atlanta**, with public-domain USDA NAIP imagery.
+For a georeferenced track, Tenths downloads the image once and keeps it in `%LOCALAPPDATA%\Tenths\Backgrounds\<sim>\<track>.sat.jpg` (with a `.sat.json` file describing it). Currently available: **Road Atlanta**, with public-domain USDA NAIP imagery.
 
 ## `backgrounds.json`
 
