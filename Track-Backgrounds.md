@@ -31,6 +31,6 @@ Describes, for each track, the outline image, its alignment with the game coordi
 |---|---|---|
 | Assetto Corsa EVO | `evo` | `Backgrounds\evo\<track>.png` |
 | Project Motor Racing | `pmr` | `Backgrounds\pmr\<track>.png` |
-| Assetto Corsa Rally | `rally` | `Backgrounds\rally\<stage>.png` (none yet) |
+| Assetto Corsa Rally | `rally` | `Backgrounds\rally\<route>-<variant>.png`, e.g. `munster-short2_reverse.png` (none yet) |
 
 The sim of a session comes from its file, so a lap from one game never gets the image of the other. A `backgrounds.json` (and images in `Backgrounds\<sim>\`) next to the `.exe` override the built-in ones, so you can fix or add tracks without rebuilding. An old file with a plain list (no sections) is still read, as the `evo` section. See [[Settings Files]].
