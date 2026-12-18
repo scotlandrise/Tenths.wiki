@@ -33,5 +33,4 @@
 | [[Reference Laps]] | The reference lap database |
 | [[Track Backgrounds]] | Track outlines, satellite images, turn labels |
 | [[Settings Files]] | `graphs.json`, `grab.json`, `backgrounds.json` |
-| [[Building from Source]] | Solution structure, build and publish |
 | [[FAQ]] | Common questions and problems |
