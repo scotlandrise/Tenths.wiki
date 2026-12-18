@@ -19,6 +19,8 @@ In the **Analyze** window, **Info** panel:
 - **Reference → Load...**: the session with the lap to beat (a faster driver, or your best day).
 - **Mine → Load...**: your session.
 
+To load many sessions at once: **File → Load → From folder (game, track, car)...**. Choose the folder where your files are, then the game, the track and the car (or all cars): all the matching files are selected, and **Load as Mine**, **Load as Reference** or **Load as both** loads them together.
+
 The fastest lap of each list is marked **★ best**; valid laps have a green **✓**, invalid ones a red **✗** and are faded.
 
 ## 3. Compare
