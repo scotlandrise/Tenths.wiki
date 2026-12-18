@@ -4,7 +4,7 @@ From zero to your first comparison in five minutes.
 
 ## 1. Record some laps
 
-1. Start **Assetto Corsa EVO** or **Project Motor Racing** and go on track.
+1. Start **Assetto Corsa EVO**, **Project Motor Racing** or **Assetto Corsa Rally** and go on track (in Rally, start a stage).
 2. Start **Tenths**, open the **Grab** window and choose the game at the top.
 3. Choose **Manual** (you press *Save*) or **Auto** (every session is saved in a folder you choose).
 4. Drive a few laps.

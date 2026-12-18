@@ -1,6 +1,6 @@
 ![Tenths](images/wiki-banner.png)
 
-**Tenths** (formerly EvoTelemetry) records your laps in **Assetto Corsa EVO** and **Project Motor Racing** and lets you compare them with a reference lap, channel by channel, to see exactly where you gain or lose time.
+**Tenths** (formerly EvoTelemetry) records your laps in **Assetto Corsa EVO**, **Project Motor Racing** and **Assetto Corsa Rally** and lets you compare them with a reference lap, channel by channel, to see exactly where you gain or lose time.
 
 ![Analyze window](images/analyze.png)
 

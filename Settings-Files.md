@@ -43,11 +43,11 @@ Game, mode (manual/auto) and folder of the [[Grab Window]]. For Project Motor Ra
 
 | Key | Meaning |
 |---|---|
-| `Game` | `acevo` or `pmr` |
+| `Game` | `acevo`, `pmr` or `acr` |
 | `PmrPort` | UDP port of the PMR telemetry (default `7576`) |
 | `PmrMulticast` | `true` to join the multicast group (default); `false` if the game sends to `localhost` or to this PC's address |
 | `PmrMulticastGroup` | Multicast group (default `224.0.0.150`) |
 
 ## `backgrounds.json`
 
-Track data (outline, alignment, turns, georeference), one section per sim (`evo`, `pmr`). Optional, and the only file read from next to the `.exe`: if missing, the built-in copy is used. See [[Track Backgrounds]].
+Track data (outline, alignment, turns, georeference), one section per sim (`evo`, `pmr`, `rally`). Optional, and the only file read from next to the `.exe`: if missing, the built-in copy is used. See [[Track Backgrounds]].

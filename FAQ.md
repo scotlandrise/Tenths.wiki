@@ -6,6 +6,9 @@ Check that the right game is selected at the top of the Grab window, then start 
 **Project Motor Racing: the Grab window keeps waiting for data.**
 Enable the UDP telemetry in the game options, with the same port as Tenths (default `7576`). If the game sends to `localhost` or to this PC's address instead of the multicast group, set `"PmrMulticast": false` in `grab.json` (with Tenths closed). See [[Settings Files]].
 
+**Assetto Corsa Rally: no lap is recorded.**
+A stage run is recorded from the start line: start the stage with Tenths already open and the Grab window on *Assetto Corsa Rally*. A run already going when Tenths opens is skipped, and a run left before the finish is saved as an invalid lap.
+
 **Compare is greyed out.**
 Choose one lap in *Reference* and one in *Mine* first.
 

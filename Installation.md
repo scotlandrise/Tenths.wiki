@@ -3,7 +3,7 @@
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- Assetto Corsa EVO or Project Motor Racing (for recording laps; analyzing saved laps works without the game)
+- Assetto Corsa EVO, Project Motor Racing or Assetto Corsa Rally (for recording laps; analyzing saved laps works without the game)
 
 Nothing else: the `.exe` contains the .NET runtime and all libraries.
 

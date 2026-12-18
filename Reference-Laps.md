@@ -10,7 +10,7 @@ When you load a session as reference, Tenths can offer to store its laps in the 
 
 **Reference → Load...** lets you pick a file or browse the database, filtered by game, track and car.
 
-Each saved lap remembers its game (**EVO** or **PMR**, in the *Game* column): the same circuit in two games is never mixed up, so a Project Motor Racing session is only offered Project Motor Racing laps.
+Each saved lap remembers its game (**EVO**, **PMR** or **ACR**, in the *Game* column): the same circuit in two games is never mixed up, so a Project Motor Racing session is only offered Project Motor Racing laps.
 
 ## Managing
 
